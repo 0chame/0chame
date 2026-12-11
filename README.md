@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/avatar.jpg" width="120" alt="Lain" />
-
 <img src="assets/wired.svg" width="100%" alt="0chame — The Wired" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&pause=1200&color=39ff14&center=true&vCenter=true&width=460&lines=CONNECTING+TO+THE+WIRED...;ACCESS+GRANTED+%2F+0CHAME;LET%27S+ALL+LOVE+LAIN)](https://github.com/0chame)
