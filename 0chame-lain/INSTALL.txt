@@ -1,8 +1,0 @@
-1. Создай публичный репозиторий 0chame/0chame на GitHub.
-2. Загрузи README.md, assets/wired.svg и .github/workflows/snake.yml, сохраняя пути. INSTALL.txt загружать не обязательно.
-3. В Actions выбери Wired contribution snake → Run workflow (ветка main или основная ветка репозитория).
-4. Если запись запрещена, проверь Settings → Actions → General → Workflow permissions и политики аккаунта.
-5. После успешного запуска появится ветка output. Удали строки комментария <!-- ... и --> вокруг изображения змейки в README.md, оставив сам тег img.
-6. Статистика использует внешние публичные сервисы; возможны задержки и ограничения. SVG-анимации могут зависеть от клиента GitHub.
-
-Аватар: GitHub → Settings → Public profile → Edit picture → Upload a photo. Выбери assets/avatar.jpg.
