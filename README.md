@@ -32,7 +32,9 @@ visitor@wired:~$ connect --wired
 
 ### `03 // СЕТЕВАЯ АКТИВНОСТЬ`
 
-Змейка коммитов появится после настройки GitHub Actions.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/0chame/0chame/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+</div>
 
 [Открыть репозитории →](https://github.com/0chame?tab=repositories)
 
