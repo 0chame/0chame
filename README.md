@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/monogatari-opening.svg" width="100%" alt="0chame • Hitagi Crab — красный степлер над городом на закате">
+  <img src="./assets/hitagi-sunset.svg" width="100%" alt="0chame • Хитаги Сэндзёгахара у окна в лучах заката">
 </p>
 
 <p align="center">
