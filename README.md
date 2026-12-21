@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hitagi.webp" width="100%" alt="0chame • Хитаги Сэндзёгахара и её красный степлер — Hitagi Crab">
+  <img src="./assets/monogatari-opening.svg" width="100%" alt="0chame • Hitagi Crab — красный степлер над городом на закате">
 </p>
 
 <p align="center">
@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="./assets/monogatari.webp" width="100%" alt="Цубаса Ханэкава, Синобу Осино и Маёй Хатикудзи"><br>
   <a href="https://github.com/0chame/python-start"><img src="./assets/tsubasa.svg" width="33%" alt="Python — задачи и практические работы"></a><a href="https://github.com/0chame/Sketh"><img src="./assets/shinobu.svg" width="34%" alt="Sk3tch — подготовка моделей к 3D-печати"></a><a href="https://github.com/0chame/individual_project"><img src="./assets/mayoi.svg" width="33%" alt="Цифровой баланс — макеты сервиса для анализа экранного времени"></a>
 </p>
 
