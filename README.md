@@ -1,48 +1,23 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/hitagi.webp" width="100%" alt="0chame • Хитаги Сэндзёгахара и её красный степлер — Hitagi Crab">
+</p>
 
-<img src="assets/wired.svg" width="100%" alt="0chame — The Wired" />
+<p align="center">
+  <a href="https://github.com/0chame?tab=repositories"><b>Репозитории</b></a>　·　<a href="https://gitshine.com/stats/0chame"><b>Статистика</b></a>　·　<a href="https://github.com/0chame?tab=stars"><b>Звёзды</b></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&pause=1200&color=65765B&center=true&vCenter=true&width=460&lines=CONNECTING+TO+THE+WIRED...;ACCESS+GRANTED+%2F+0CHAME;LET%27S+ALL+LOVE+LAIN)](https://github.com/0chame)
+<p align="center">
+  <img src="./assets/monogatari.webp" width="100%" alt="Цубаса Ханэкава, Синобу Осино и Маёй Хатикудзи"><br>
+  <a href="https://github.com/0chame/python-start"><img src="./assets/tsubasa.svg" width="33%" alt="Python — задачи и практические работы"></a><a href="https://github.com/0chame/Sketh"><img src="./assets/shinobu.svg" width="34%" alt="Sk3tch — подготовка моделей к 3D-печати"></a><a href="https://github.com/0chame/individual_project"><img src="./assets/mayoi.svg" width="33%" alt="Цифровой баланс — макеты сервиса для анализа экранного времени"></a>
+</p>
 
-`接続中` · `NODE: 0chame` · `LAYER 01`
+<p align="center">
+  <a href="https://github.com/0chame?tab=overview"><img src="https://raw.githubusercontent.com/0chame/0chame/output/github-snake.svg" width="100%" alt="Активность 0chame на GitHub за год"></a>
+</p>
 
-</div>
-
-### `01 // ТЕРМИНАЛ`
-
-```text
-visitor@wired:~$ whoami
-> 0chame
-visitor@wired:~$ connect --wired
-> Соединение установлено.
-> Добро пожаловать в сеть.
-```
-
-> Present Day, Present Time.
-
-### `02 // СТАТИСТИКА СИСТЕМЫ`
-
-<div align="center">
-
-[![Статистика GitHub — 0chame](https://gitshine.com/card/0chame?theme=dark)](https://gitshine.com/stats/0chame)
-
-<sub>Статистика, языки, звёзды и график активности · обновляется сервисом GitShine</sub>
-
-</div>
-
-### `03 // СЕТЕВАЯ АКТИВНОСТЬ`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/0chame/0chame/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
-</div>
-
-[Открыть репозитории →](https://github.com/0chame?tab=repositories)
-
----
-<div align="center">
-
-`NO SIGNAL IS EVER TRULY LOST.`
-
-**Let's all love Lain.**
-
-</div>
+<details>
+  <summary><b>番外編　·　Подробная статистика</b></summary>
+  <p align="center">
+    <a href="https://gitshine.com/stats/0chame"><img src="https://gitshine.com/card/0chame?theme=dark" alt="Статистика и языки 0chame на GitHub"></a>
+  </p>
+</details>

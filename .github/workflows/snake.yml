@@ -1,5 +1,4 @@
-
-name: Wired contribution snake
+name: Monogatari contribution snake
 
 on:
   schedule:
@@ -19,7 +18,7 @@ jobs:
         with:
           github_user_name: 0chame
           outputs: |
-            dist/github-snake.svg?color_snake=%2365765B&color_dots=%23d9d8bd,%23c1c7b6,%23a3ac94,%2387927c,%2365765B
+            dist/github-snake.svg?color_snake=%23f32340&color_dots=%23322640,%235e3971,%239457a9,%23bf80d4,%23ebc4fa
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
